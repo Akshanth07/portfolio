@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Akshanth | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 40px;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+    h1 { color: #38bdf8; }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Hi, I'm Akshanth 👋</h1>
+<p>CSE (IoT) Student | C++ & Python Developer</p>
+
+<div class="card">
+  <h2>About Me</h2>
+  <p>I build IoT and AI projects and love solving real-world problems using code.</p>
+</div>
+
+<div class="card">
+  <h2>Skills</h2>
+  <p>C++ • Python • IoT • Problem Solving</p>
+</div>
+
+<div class="card">
+  <h2>Projects</h2>
+  <p>Coming soon...</p>
+</div>
+
+</body>
+</html>
